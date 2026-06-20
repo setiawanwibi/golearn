@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Berhasil Input Rekam Medis</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .success-message {
+            background-color: #ffffff;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            padding: 20px;
+            text-align: center;
+            max-width: 600px;
+            width: 80%;
+        }
+        .success-message h1 {
+            color: #0056b3;
+            margin: 0;
+            font-size: 24px;
+        }
+        .success-message p {
+            color: #555;
+            margin-top: 10px;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+    <div class="success-message">
+        <h1>Pembayaran Berhasil Dilakukan</h1>
+        <p>Anda akan dialihkan ke Halaman Paket Pembelajaran sebentar lagi...</p>
+    </div>
+
+    <script>
+        setTimeout(function() {
+            window.location.href = 'kontenakun.php';
+        }, 5000);
+    </script>
+</body>
+</html>
